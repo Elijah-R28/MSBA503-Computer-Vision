@@ -1,0 +1,11 @@
+Image,Time_ms_YOLO,Time_ms_FRCNN,Objects_Detected_YOLO,Objects_Detected_FRCNN,Mean_Confidence_YOLO,Mean_Confidence_FRCNN
+1080p_HBK_autumn-morning_GI-1024x686.jpg,78.42,1596.9,0,0,,
+Airplane.jpg,26.61,1594.81,1,1,0.8477,0.9999
+Flags.jpg,46.43,1452.15,0,1,,0.8122
+Horses.jpg,29.86,1538.14,1,1,0.9264,0.9909
+Lion.jpg,27.93,1554.6,0,1,,0.983
+Motorcycle.jpg,46.23,1708.8,2,2,0.8592,0.9932
+NYC 1920.jpg,43.41,1595.93,0,2,,0.7258
+Pink_lady_and_cross_section.jpg,39.36,1156.63,3,3,0.8623,0.9875
+Soccer.jpg,30.32,1556.4,5,7,0.8383,0.9434
+Tahoe Snow.jpg,47.76,1479.72,1,4,0.8777,0.8126

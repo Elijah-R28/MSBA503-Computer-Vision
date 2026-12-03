@@ -1,0 +1,21 @@
+Image,Model,Time_ms,Objects_Detected,Object_Labels,Confidence_Scores,Mean_Confidence
+1080p_HBK_autumn-morning_GI-1024x686.jpg,Faster R-CNN,1596.9,0,[],[],
+1080p_HBK_autumn-morning_GI-1024x686.jpg,YOLOv8n,78.42,0,[],[],
+Airplane.jpg,Faster R-CNN,1594.81,1,['airplane'],[0.9999],0.9999
+Airplane.jpg,YOLOv8n,26.61,1,['airplane'],[0.8477],0.8477
+Flags.jpg,Faster R-CNN,1452.15,1,['kite'],[0.8122],0.8122
+Flags.jpg,YOLOv8n,46.43,0,[],[],
+Horses.jpg,Faster R-CNN,1538.14,1,['horse'],[0.9909],0.9909
+Horses.jpg,YOLOv8n,29.86,1,['horse'],[0.9264],0.9264
+Lion.jpg,Faster R-CNN,1554.6,1,['dog'],[0.983],0.983
+Lion.jpg,YOLOv8n,27.93,0,[],[],
+Motorcycle.jpg,Faster R-CNN,1708.8,2,"['motorcycle', 'person']","[0.9987, 0.9876]",0.9932
+Motorcycle.jpg,YOLOv8n,46.23,2,"['motorcycle', 'person']","[0.9098, 0.8087]",0.8592
+NYC 1920.jpg,Faster R-CNN,1595.93,2,"['car', 'car']","[0.8902, 0.5613]",0.7258
+NYC 1920.jpg,YOLOv8n,43.41,0,[],[],
+Pink_lady_and_cross_section.jpg,Faster R-CNN,1156.63,3,"['apple', 'apple', 'apple']","[0.9943, 0.9938, 0.9745]",0.9875
+Pink_lady_and_cross_section.jpg,YOLOv8n,39.36,3,"['apple', 'apple', 'apple']","[0.9021, 0.8679, 0.817]",0.8623
+Soccer.jpg,Faster R-CNN,1556.4,7,"['sports ball', 'person', 'person', 'person', 'person', 'person', 'person']","[0.9995, 0.9994, 0.9994, 0.9993, 0.9972, 0.9609, 0.6482]",0.9434
+Soccer.jpg,YOLOv8n,30.32,5,"['person', 'person', 'person', 'person', 'sports ball']","[0.8771, 0.8681, 0.8476, 0.8344, 0.764]",0.8383
+Tahoe Snow.jpg,Faster R-CNN,1479.72,4,"['person', 'skis', 'boat', 'boat']","[0.9995, 0.9299, 0.7844, 0.5367]",0.8126
+Tahoe Snow.jpg,YOLOv8n,47.76,1,['person'],[0.8777],0.8777
