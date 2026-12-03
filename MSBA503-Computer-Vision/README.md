@@ -74,5 +74,10 @@ Pretrained model weights are downloaded automatically.
 
 ## Course
 
-MSBA 503 - Take-Home Assignment
+MSBA 503 Advanced AI Analytics
 University of San Diego
+Knauss School of Business
+
+## AI Usage
+
+- AI was used as a coding assistant
